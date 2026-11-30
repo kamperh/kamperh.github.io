@@ -12,6 +12,8 @@ order: 5
 
 - [On the information rate of phones, syllables and words](https://arxiv.org/abs/2611.13990)  
   H. Kamper, *arXiv preprint arXiv:2611.13990*, 2026. [[code](https://github.com/kamperh/inforate/)]
+- [Lightweight adaptation of self-supervised features using discovered spoken-term pairs](https://arxiv.org/abs/2611.35657)  
+  C. Abrahamson, N. Visser, and H. Kamper, *arXiv preprint arXiv:2611.35657*, 2026.
 - [Factorized self-supervised speech tokenization](https://arxiv.org/abs/2611.18898)  
   B. Van Niekerk, J-P. Letendre, N. Visser, H. Seute, H. Kamper, M. Ravanelli, Accepted to *NeurIPS*, 2026. [[code](https://github.com/ubisoft/ubisoft-laforge-facto/), [samples](https://ubisoft-laforge.github.io/speech/facto/)]
 - [Mapping written words to spoken words in a different language using only visual grounding](https://arxiv.org/abs/2608.26925)  
