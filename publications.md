@@ -12,6 +12,8 @@ order: 5
 
 - [On the information rate of phones, syllables and words](https://arxiv.org/abs/2611.13990)  
   H. Kamper, *arXiv preprint arXiv:2611.13990*, 2026. [[code](https://github.com/kamperh/inforate/)]
+- [Do better syllable boundaries improve pure spoken language models?](https://arxiv.org/abs/2612.01115)  
+  N. Visser and H. Kamper, Accepted to *IEEE Signal Processing Letters*, 2027. [[code](https://github.com/nicolvisser/spool), [samples](https://spool-demo.netlify.app/)]
 - [Lightweight adaptation of self-supervised features using discovered spoken-term pairs](https://arxiv.org/abs/2611.35657)  
   C. Abrahamson, N. Visser, and H. Kamper, *arXiv preprint arXiv:2611.35657*, 2026. [[code](https://github.com/camrynx/correspondence/)]
 - [Factorized self-supervised speech tokenization](https://arxiv.org/abs/2611.18898)  
